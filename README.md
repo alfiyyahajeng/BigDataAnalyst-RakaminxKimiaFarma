@@ -1,0 +1,2 @@
+# BigDataAnalyst-RakaminxKimiaFarma
+BigQuery 
